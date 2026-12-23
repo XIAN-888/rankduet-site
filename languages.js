@@ -1,0 +1,290 @@
+const translations = {
+  "en": [
+    [
+      "Support",
+      "Privacy",
+      "Language",
+      "Email support",
+      "Example",
+      "23 December 2026"
+    ],
+    "Did you both pick the same favorite?",
+    "Compare five ideas, one ranking at a time. A single purchase includes all 12 topics and your own lists.",
+    [
+      "Café",
+      "Beach",
+      "Cinema",
+      "Market",
+      "Hike"
+    ],
+    "How to compare",
+    "Pick a topic or enter five different choices. Tap from favorite to least favorite. Undo the last tap to make a correction. Pass the phone so the other person can rank the options without seeing your order.",
+    "How to reply by text",
+    "After “Hide my picks”, tap “Invite by text” and share the numbered list. Your friend replies with five digits in order of preference. Enter the reply on your iPhone. Your friend needs no app. If the answer is rejected, check that each digit from 1 to 5 appears exactly once. In the example, 25134 puts the beach first.",
+    "Reading the lines",
+    "Each line follows one idea between the two lists. Tap the percentage for details. Five options make ten pairs. Each pair you both ordered the same way adds 10%. Review past comparisons on the same device or share the result image.",
+    "Need help? Include your iPhone model, iOS version and the steps that led to the issue. Leave personal answers out of your email.",
+    "Your choices stay on your device.",
+    "RankDuet stores topics, drafts, preferences and comparison history locally. The app collects no personal data, requires no account and has no advertising, analytics or tracking tools.",
+    "Sharing and deletion",
+    "You decide whether to share an invitation or result through iOS. The chosen service applies its own policies. RankDuet cannot read your messages. Delete individual comparisons from History. Deleting the app removes its local data. Copies already shared or backed up must be managed separately.",
+    "Support and this website",
+    "If you email us, we use your address and the information you provide to handle your request. Contact us at the address below for help or to request deletion of correspondence. GitHub Pages hosts these pages and may log IP addresses for security. We add no trackers or cookies."
+  ],
+  "zh-Hans": [
+    [
+      "支持",
+      "隐私政策",
+      "语言",
+      "邮件联系",
+      "示例",
+      "2026 年 12 月 23 日"
+    ],
+    "你的第一名，也是对方的第一名吗？",
+    "各自排好五项，再看看彼此的选择。一次付费下载，包含 12 个话题，也能自定义清单。",
+    [
+      "咖啡馆",
+      "海边",
+      "电影院",
+      "逛市集",
+      "爬山"
+    ],
+    "两个人怎么排？",
+    "选一个话题，或写下五个不同的选项。从最喜欢的开始依次点选，点错可以撤回上一步。把手机交给对方，对方看不到你的排序，可以按自己的喜好排。",
+    "朋友怎么用文字回复？",
+    "点“藏起我的排序”，再选“发消息邀请”，发送带编号的清单。朋友无需安装 App，按喜好回复五位数字即可。在你的手机上输入回复。如果无法使用，请检查 1 到 5 是否各出现一次。图中回复 25134，表示最想去海边。",
+    "彩线代表什么？",
+    "每条线连接同一选项在两边的名次。五项可以两两组成十对。每有一对的先后顺序相同，相似度就增加 10%。点百分比查看算法。可在同一设备上回看历史结果，也可分享结果图。",
+    "需要帮助时，请在邮件中写明 iPhone 机型、iOS 版本和出现问题前的操作。无需发送私人回答。",
+    "你的选择保存在本机。",
+    "默契排排看在本地保存话题、草稿、偏好和比较记录。App 不收集个人数据，不要求注册，也没有广告、分析或跟踪工具。",
+    "分享和删除",
+    "由你决定是否通过 iOS 分享邀请或结果，所选服务按其隐私政策处理。App 无法读取你的消息。可在历史记录中删除单次比较。删除 App 会移除其本地数据，已发出的副本和备份需另行管理。",
+    "邮件支持和本网站",
+    "来信时，我们使用你的邮箱和你提供的内容处理问题。如需帮助或希望删除来往邮件，可联系下方邮箱。网站由 GitHub Pages 托管，该平台可能为安全目的记录 IP 地址。本网站未添加跟踪器或 Cookie。"
+  ],
+  "zh-Hant": [
+    [
+      "支援",
+      "隱私權政策",
+      "語言",
+      "寄信聯絡",
+      "範例",
+      "2026 年 12 月 23 日"
+    ],
+    "你的第一名，也是對方的第一名嗎？",
+    "各自排好五項，再看看彼此的選擇。一次付費下載，包含 12 個話題，也能自訂清單。",
+    [
+      "咖啡廳",
+      "海邊",
+      "電影院",
+      "逛市集",
+      "爬山"
+    ],
+    "兩個人怎麼排？",
+    "挑一個話題，或寫下五個不同的選項。從最喜歡的開始依序點選，點錯可以復原上一步。把手機交給對方，你的排序會先隱藏，讓對方照自己的喜好排。",
+    "朋友怎麼用文字回覆？",
+    "傳送有編號的清單。朋友不用安裝 App，依喜好回覆五位數字即可。在你的手機上輸入回覆。如果無法使用，請檢查 1 到 5 是否各出現一次。範例中的 25134 代表最想去海邊。",
+    "彩線代表什麼？",
+    "每條線連起同一個選項在兩邊的名次。五項可兩兩組成十對。每有一對的先後順序相同，相似度就增加 10%。點百分比查看算法。可以在同一部裝置回顧過去的結果，也能分享結果圖。",
+    "需要協助時，請在信中註明 iPhone 機型、iOS 版本，以及發生問題前的操作。無須附上私人答案。",
+    "你的選擇留在裝置上。",
+    "默契排排看將話題、草稿、偏好和比較紀錄儲存在本機。App 不蒐集個人資料，無須註冊，沒有廣告、分析或追蹤工具。",
+    "分享與刪除",
+    "你可以自行決定是否透過 iOS 分享邀請或結果，所選服務依其隱私權政策處理。App 無法讀取你的訊息。可在歷史紀錄中刪除單次比較。刪除 App 會移除其本機資料，已分享或備份的副本需另行管理。",
+    "電子郵件支援與本網站",
+    "若你來信，我們會使用你的電子郵件地址和提供的內容處理問題。若需協助或希望刪除往來郵件，請洽下方信箱。網站由 GitHub Pages 託管，該平台可能基於安全目的記錄 IP 位址。本網站未加入追蹤工具或 Cookie。"
+  ],
+  "ja": [
+    [
+      "サポート",
+      "プライバシーポリシー",
+      "言語",
+      "メールで相談",
+      "例",
+      "2026年12月23日"
+    ],
+    "あなたの一番は、相手の一番？",
+    "5つの候補を別々に並べて、ふたりの好みを見比べてみましょう。買い切りで、12のお題と自分で作るリストを使えます。",
+    [
+      "カフェ",
+      "海辺",
+      "映画館",
+      "マルシェ",
+      "山登り"
+    ],
+    "ふたりで選ぶには",
+    "お題を選ぶか、異なる候補を5つ入力します。一番好きなものから順にタップしてください。直前の操作は取り消せます。iPhoneを渡すと、相手はあなたの順位を見ずに選べます。",
+    "メッセージで答えるには",
+    "番号付きのリストを送ります。相手はアプリを入れずに、好きな順に数字を5つ並べて返信できます。届いた数字を自分のiPhoneに入力します。入力できない場合は、1〜5を1回ずつ使っているかご確認ください。図の「25134」は海辺が1位です。",
+    "線の見方",
+    "同じ候補の順位が左右の線でつながります。パーセントは今回の順位の近さだけを表します。同じ端末で履歴を見返したり、結果を画像で共有したりできます。",
+    "お問い合わせの際は、iPhoneの機種、iOSのバージョン、問題が起きたときの手順をお知らせください。個人的な回答は不要です。",
+    "選んだ内容は端末内に保存されます。",
+    "RankDuetはお題、下書き、選択内容、比較履歴を端末に保存します。個人情報の収集やアカウント登録はなく、広告、解析、追跡ツールもありません。",
+    "共有と削除",
+    "招待や結果をiOSから共有するかどうかは自分で選べます。共有先にはそのサービスのポリシーが適用されます。アプリがメッセージを読むことはありません。履歴から比較結果を個別に削除できます。アプリを削除すると端末内のデータも削除されます。共有済みのコピーやバックアップは別途管理してください。",
+    "メールでのお問い合わせと本サイト",
+    "お問い合わせの際は、メールアドレスとお送りいただいた内容を対応のために使用します。ご相談やメールの削除依頼は下記までご連絡ください。ホスティング元のGitHub PagesはセキュリティのためIPアドレスを記録する場合があります。本サイト独自の追跡ツールやCookieはありません。"
+  ],
+  "ko": [
+    [
+      "지원",
+      "개인정보 처리방침",
+      "언어",
+      "이메일 문의",
+      "예시",
+      "2026년 12월 23일"
+    ],
+    "내 1위가 상대의 1위일까요?",
+    "다섯 가지를 각자 순서대로 고르고 두 사람의 취향을 비교하세요. 한 번 구매하면 12가지 주제와 직접 만드는 목록을 이용할 수 있어요.",
+    [
+      "카페",
+      "바닷가",
+      "영화관",
+      "시장 구경",
+      "등산"
+    ],
+    "둘이서 어떻게 고르나요?",
+    "주제를 선택하거나 서로 다른 후보 다섯 가지를 입력하세요. 가장 좋아하는 것부터 탭하고, 잘못 누르면 직전 선택을 되돌리세요. 기기를 건네면 첫 번째 순위가 가려져 상대도 자유롭게 고를 수 있어요.",
+    "메시지로 어떻게 답하나요?",
+    "번호가 있는 목록을 보내세요. 친구는 앱을 설치하지 않고도 좋아하는 순서대로 숫자 다섯 개를 보내면 돼요. 받은 답을 내 iPhone에 입력하세요. 입력이 안 되면 1부터 5까지 각각 한 번만 썼는지 확인하세요. 예시의 25134는 바닷가가 1위라는 뜻이에요.",
+    "색깔 선은 어떤 뜻인가요?",
+    "선 하나가 같은 후보의 양쪽 순위를 이어 줘요. 백분율은 이번 두 순위가 얼마나 비슷한지만 보여 줘요. 같은 기기에서 지난 결과를 보거나 이미지로 공유할 수 있어요.",
+    "문의할 때는 iPhone 기종, iOS 버전과 문제가 발생하기 전의 동작을 알려 주세요. 개인적인 답변은 보내지 마세요.",
+    "선택한 내용은 내 기기에 저장됩니다.",
+    "RankDuet은 주제, 작성 중인 내용, 선호도 및 비교 기록을 기기에 저장합니다. 앱에서 개인정보를 수집하지 않으며 회원 가입, 광고, 분석 및 추적 도구가 없습니다.",
+    "공유 및 삭제",
+    "iOS를 통해 초대나 결과를 공유할지 직접 결정합니다. 선택한 서비스에는 해당 서비스의 정책이 적용됩니다. 앱은 메시지를 읽을 수 없습니다. 기록에서 비교 결과를 개별 삭제할 수 있습니다. 앱을 삭제하면 로컬 데이터도 삭제됩니다. 이미 공유한 사본이나 백업은 별도로 관리해야 합니다.",
+    "이메일 문의 및 웹사이트",
+    "이메일 주소와 문의 내용은 요청을 처리하는 데 사용합니다. 도움이나 이메일 삭제를 원하시면 아래 주소로 연락해 주세요. 사이트 호스팅 업체인 GitHub Pages는 보안을 위해 IP 주소를 기록할 수 있습니다. 이 사이트는 추적 도구나 쿠키를 별도로 추가하지 않습니다."
+  ],
+  "de": [
+    [
+      "Hilfe",
+      "Datenschutz",
+      "Sprache",
+      "E-Mail schreiben",
+      "Beispiel",
+      "23. Dezember 2026"
+    ],
+    "Steht bei euch dasselbe ganz oben?",
+    "Ordnet fünf Ideen getrennt und vergleicht eure Listen. Ein Kauf umfasst alle 12 Themen und eigene Vorschläge.",
+    [
+      "Café",
+      "Strand",
+      "Kino",
+      "Markt",
+      "Wandern"
+    ],
+    "So erstellt ihr zwei Listen",
+    "Wählt ein Thema oder gebt fünf verschiedene Ideen ein. Tippe zuerst auf deinen Favoriten und danach auf die übrigen Ideen. Den letzten Tipp kannst du rückgängig machen. Gib das iPhone weiter. Deine Reihenfolge bleibt für die andere Person verborgen.",
+    "So antwortet ihr per Nachricht",
+    "Schick die nummerierte Liste. Die andere Person braucht keine App und antwortet mit den fünf Ziffern in ihrer Wunschreihenfolge. Gib die Antwort auf deinem iPhone ein. Falls das nicht klappt, prüfe, ob jede Ziffer von 1 bis 5 genau einmal vorkommt. Bei 25134 steht im Beispiel der Strand an erster Stelle.",
+    "Was zeigen die Linien?",
+    "Jede Linie verbindet die beiden Plätze einer Idee. Der Prozentwert vergleicht nur diese Listen. Auf demselben Gerät kannst du frühere Ergebnisse ansehen oder den Vergleich als Bild teilen.",
+    "Schreib uns bei Fragen dein iPhone-Modell, die iOS-Version und die Schritte vor dem Problem. Lass persönliche Antworten weg.",
+    "Deine Auswahl bleibt auf deinem Gerät.",
+    "RankDuet speichert Themen, Entwürfe, Vorlieben und Vergleiche lokal. Die App erfasst keine personenbezogenen Daten, erfordert kein Konto und enthält weder Werbung noch Analyse- oder Trackingtools.",
+    "Teilen und Löschen",
+    "Du entscheidest über das Teilen von Einladungen und Ergebnissen über iOS. Es gelten die Datenschutzregeln des gewählten Dienstes. Die App kann deine Nachrichten nicht lesen. Einzelne Vergleiche lassen sich im Verlauf löschen. Mit dem Löschen der App entfernst du ihre lokalen Daten. Geteilte Kopien und Backups verwaltest du separat.",
+    "E-Mail und Website",
+    "Bei Anfragen verwenden wir deine E-Mail-Adresse und Angaben zur Bearbeitung. Über die unten angegebene Adresse kannst du uns um Hilfe oder die Löschung des Schriftwechsels bitten. Unser Hostinganbieter GitHub Pages kann aus Sicherheitsgründen IP-Adressen protokollieren. Wir setzen keine eigenen Cookies oder Tracker ein."
+  ],
+  "fr": [
+    [
+      "Assistance",
+      "Confidentialité",
+      "Langue",
+      "Nous écrire",
+      "Exemple",
+      "23 décembre 2026"
+    ],
+    "Le même coup de cœur à deux ?",
+    "Classez chacun cinq idées et comparez vos choix. Un seul achat inclut les 12 thèmes et vos propres listes.",
+    [
+      "Café",
+      "Plage",
+      "Cinéma",
+      "Marché",
+      "Randonnée"
+    ],
+    "Pour comparer vos choix",
+    "Choisissez un thème ou saisissez cinq idées différentes. Touchez les idées dans l’ordre, en commençant par votre préférée. Vous pouvez annuler le dernier choix. Passez l’iPhone à l’autre personne sans lui montrer votre classement.",
+    "Pour répondre par message",
+    "Envoyez la liste numérotée. Sans installer l’app, l’autre personne répond avec les cinq chiffres par ordre de préférence. Saisissez la réponse sur votre iPhone. En cas de refus, vérifiez que chaque chiffre de 1 à 5 apparaît une seule fois. Dans l’exemple, 25134 place la plage en tête.",
+    "Comment lire les lignes ?",
+    "Chaque ligne relie les deux places d’une même idée. Le pourcentage compare uniquement ces classements. Consultez les résultats précédents sur le même appareil ou partagez une image du comparatif.",
+    "Besoin d’aide ? Indiquez le modèle d’iPhone, la version d’iOS et les étapes avant le problème. Gardez vos réponses personnelles pour vous.",
+    "Vos choix restent sur votre appareil.",
+    "RankDuet conserve vos thèmes, brouillons, préférences et comparatifs sur l’appareil. L’app ne collecte aucune donnée personnelle et ne comporte ni compte, ni publicité, ni outil d’analyse ou de suivi.",
+    "Partage et suppression",
+    "Vous décidez de partager une invitation ou un résultat via iOS. La politique du service choisi s’applique. L’app ne peut pas lire vos messages. Vous pouvez supprimer un résultat dans l’historique. La suppression de l’app efface ses données locales. Les sauvegardes et les copies partagées sont à gérer séparément.",
+    "Assistance et site web",
+    "Si vous nous écrivez, nous utilisons votre adresse et vos informations pour traiter votre demande. Pour obtenir de l’aide ou demander l’effacement de vos échanges, écrivez à l’adresse ci-dessous. Notre hébergeur GitHub Pages peut enregistrer les adresses IP à des fins de sécurité. Nous n’ajoutons ni traceurs ni cookies."
+  ],
+  "es": [
+    [
+      "Ayuda",
+      "Privacidad",
+      "Idioma",
+      "Escribir por correo",
+      "Ejemplo",
+      "23 de diciembre de 2026"
+    ],
+    "¿Coincidís en el primer puesto?",
+    "Ordenad cinco planes por separado y comparad las listas. Una sola compra incluye los 12 temas y las listas propias.",
+    [
+      "Cafetería",
+      "Playa",
+      "Cine",
+      "Mercado",
+      "Senderismo"
+    ],
+    "Cómo comparar las listas",
+    "Elegid un tema o escribid cinco opciones distintas. Toca primero tu favorita y sigue en orden. Puedes deshacer el último toque. Pasa el iPhone a la otra persona para que elija sin ver tu lista.",
+    "Cómo responder por mensaje",
+    "Envía la lista numerada. La otra persona puede contestar con las cinco cifras por orden de preferencia sin instalar la app. Introduce su respuesta en tu iPhone. Si no se acepta, comprueba que aparezcan los números del 1 al 5 una sola vez cada uno. En el ejemplo, 25134 pone la playa en primer lugar.",
+    "Qué indican las líneas",
+    "Cada línea conecta los dos puestos de la misma idea. El porcentaje solo compara estas listas. Puedes volver a ver resultados en el mismo dispositivo o compartir la comparación como imagen.",
+    "Para pedir ayuda, indica el modelo de iPhone, la versión de iOS y los pasos previos al problema. Omite tus respuestas personales.",
+    "Tus preferencias se quedan en tu dispositivo.",
+    "RankDuet guarda los temas, los borradores, las preferencias y el historial de comparaciones en el dispositivo. La app no recopila datos personales ni requiere una cuenta. Tampoco incluye anuncios, análisis ni rastreadores.",
+    "Compartir y eliminar",
+    "Tú decides si compartes una invitación o el resultado a través de iOS. Se aplica la política del servicio elegido. La app no puede leer tus mensajes. Puedes eliminar cada resultado en el historial. Al eliminar la app se borran sus datos locales. Las copias compartidas y las copias de seguridad se gestionan por separado.",
+    "Ayuda y sitio web",
+    "Usamos tu dirección de correo y lo que nos envías para atender tu consulta. Para pedir ayuda o solicitar que borremos los mensajes, escríbenos a la dirección de abajo. GitHub Pages aloja este sitio y puede registrar direcciones IP por seguridad. No añadimos rastreadores ni cookies."
+  ],
+  "pt-BR": [
+    [
+      "Suporte",
+      "Privacidade",
+      "Idioma",
+      "Enviar e-mail",
+      "Exemplo",
+      "23 de dezembro de 2026"
+    ],
+    "A primeira escolha é a mesma?",
+    "Cada um coloca cinco ideias em ordem e depois vocês comparam. Uma única compra inclui os 12 temas e as listas personalizadas.",
+    [
+      "Cafeteria",
+      "Praia",
+      "Cinema",
+      "Feira",
+      "Trilha"
+    ],
+    "Como comparar as escolhas",
+    "Escolham um tema ou escrevam cinco opções diferentes. Toque primeiro na sua favorita e continue em ordem de preferência. Você pode desfazer o último toque. Passe o iPhone para a outra pessoa, que poderá escolher sem ver a sua lista.",
+    "Como responder por mensagem",
+    "Envie a lista numerada. A outra pessoa pode responder com cinco números em ordem de preferência, sem instalar o app. Digite a resposta no seu iPhone. Se ela não for aceita, veja se cada número de 1 a 5 aparece uma única vez. No exemplo, 25134 coloca a praia em primeiro lugar.",
+    "O que mostram as linhas?",
+    "Cada linha liga as duas posições da mesma ideia. A porcentagem compara só essas listas. Você pode rever resultados anteriores no mesmo aparelho ou compartilhar a comparação como imagem.",
+    "Para pedir ajuda, informe o modelo do iPhone, a versão do iOS e os passos antes do problema. Não envie suas respostas pessoais.",
+    "Suas escolhas ficam no seu aparelho.",
+    "O RankDuet salva temas, rascunhos, preferências e o histórico de comparações no aparelho. O app não coleta dados pessoais nem exige uma conta. Não contém anúncios nem ferramentas de análise ou rastreamento.",
+    "Compartilhamento e exclusão",
+    "Você decide se quer compartilhar convites ou resultados pelo iOS. Vale a política do serviço escolhido. O app não lê suas mensagens. Você pode apagar cada comparação no histórico. Apagar o app remove os dados locais. As cópias de segurança e as já compartilhadas são gerenciadas separadamente.",
+    "Suporte e site",
+    "Se você nos enviar um e-mail, usaremos seu endereço e as informações enviadas para atender à solicitação. Para pedir ajuda ou solicitar a exclusão da correspondência, escreva ao endereço abaixo. O GitHub Pages hospeda o site e pode registrar endereços IP por segurança. Não adicionamos rastreadores nem cookies."
+  ]
+};
